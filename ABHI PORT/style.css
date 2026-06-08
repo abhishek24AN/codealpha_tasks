@@ -1,0 +1,284 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  background: linear-gradient(135deg, #1c1c1c, #3a3a3a);
+  text-align: center;
+  padding: 60px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+header img {
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  border: 4px solid #00bcd4;
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.5);
+  transition: transform 0.3s;
+}
+
+header img:hover {
+  transform: scale(1.1);
+}
+
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #222, #444);
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  margin-top: 20px;
+  border: 4px solid #fff;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Navbar */
+nav {
+  background: #333;
+  padding: 12px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #00bcd4;
+}
+
+/* Sections */
+section {
+  max-width: 900px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: #eee;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  transition: transform 0.2s, background 0.3s;
+  cursor: pointer;
+}
+
+.skill:hover {
+  background: #00bcd4;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Projects */
+ul {
+  list-style: none;
+}
+
+ul li {
+  margin: 10px 0;
+  padding: 10px;
+  background: #fafafa;
+  border-left: 4px solid #00bcd4;
+  transition: transform 0.2s;
+}
+
+ul li:hover {
+  transform: translateX(10px);
+}
+
+/* Contact Links */
+#contact a {
+  color: #00bcd4;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+#contact a:hover {
+  color: #222;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #222;
+  color: #fff;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+
+.skill {
+  background: linear-gradient(120deg, #00bcd4, #ff4081);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+
+header img {
+  margin-top: 10px;
+  border: 3px solid white;
+}
+
+nav {
+  background: #444;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+section {
+  padding: 30px;
+  background: white;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Contact Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+form h3 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+  border: 1px solid #007bff;
+}
+
+form button {
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+form button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+#contact p {
+  font-size: 15px;
+}
+
+
+
